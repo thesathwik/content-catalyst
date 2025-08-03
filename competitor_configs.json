@@ -1,0 +1,78 @@
+{
+  "last_updated": "2025-07-29T22:20:12.743370",
+  "competitors": [
+    {
+      "name": "TechCorp",
+      "urls": [
+        "https://techcorp.com/blog",
+        "https://techcorp.com/about",
+        "https://techcorp.com/products"
+      ],
+      "content_types": [
+        "blog",
+        "company",
+        "product"
+      ],
+      "monitoring_frequency": "daily",
+      "enabled": true,
+      "last_monitored": "2025-07-30T02:10:56.110799",
+      "metadata": {}
+    },
+    {
+      "name": "InnovateLabs",
+      "urls": [
+        "https://innovatelabs.com/insights",
+        "https://innovatelabs.com/solutions"
+      ],
+      "content_types": [
+        "blog",
+        "product"
+      ],
+      "monitoring_frequency": "weekly",
+      "enabled": true,
+      "last_monitored": "2025-07-30T02:11:03.996813",
+      "metadata": {}
+    },
+    {
+      "name": "TestCompetitor",
+      "urls": [
+        "https://example.com"
+      ],
+      "content_types": [
+        "blog"
+      ],
+      "monitoring_frequency": "daily",
+      "enabled": true,
+      "last_monitored": null,
+      "metadata": {}
+    },
+    {
+      "name": "TestCorp",
+      "urls": [
+        "https://example.com/blog",
+        "https://example.com/about"
+      ],
+      "content_types": [
+        "blog",
+        "company"
+      ],
+      "monitoring_frequency": "daily",
+      "enabled": true,
+      "last_monitored": null,
+      "metadata": {}
+    },
+    {
+      "name": "SampleLabs",
+      "urls": [
+        "https://example.org/insights"
+      ],
+      "content_types": [
+        "blog"
+      ],
+      "monitoring_frequency": "weekly",
+      "enabled": true,
+      "last_monitored": null,
+      "metadata": {}
+    }
+  ]
+}

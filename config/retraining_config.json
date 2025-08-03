@@ -1,0 +1,75 @@
+{
+  "retraining_configs": {
+    "quick": {
+      "description": "Quick training for testing and development",
+      "lora_r": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.1,
+      "learning_rate": 5e-4,
+      "num_epochs": 1,
+      "batch_size": 2,
+      "gradient_accumulation_steps": 2,
+      "warmup_steps": 50,
+      "max_seq_length": 1024,
+      "min_edit_length": 5,
+      "max_edit_length": 500
+    },
+    "standard": {
+      "description": "Standard training for production use",
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.1,
+      "learning_rate": 2e-4,
+      "num_epochs": 3,
+      "batch_size": 4,
+      "gradient_accumulation_steps": 4,
+      "warmup_steps": 100,
+      "max_seq_length": 2048,
+      "min_edit_length": 10,
+      "max_edit_length": 1000
+    },
+    "extensive": {
+      "description": "Extensive training for maximum quality",
+      "lora_r": 32,
+      "lora_alpha": 64,
+      "lora_dropout": 0.15,
+      "learning_rate": 1e-4,
+      "num_epochs": 5,
+      "batch_size": 2,
+      "gradient_accumulation_steps": 8,
+      "warmup_steps": 200,
+      "max_seq_length": 4096,
+      "min_edit_length": 15,
+      "max_edit_length": 2000
+    }
+  },
+  "model_configs": {
+    "phi3_mini": {
+      "base_model_name": "microsoft/Phi-3-mini-4k-instruct",
+      "target_modules": ["q_proj", "v_proj", "k_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
+      "max_seq_length": 4096
+    },
+    "phi3_small": {
+      "base_model_name": "microsoft/Phi-3-small-8k-instruct",
+      "target_modules": ["q_proj", "v_proj", "k_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
+      "max_seq_length": 8192
+    }
+  },
+  "evaluation_metrics": {
+    "perplexity_weight": 0.4,
+    "edit_accuracy_weight": 0.4,
+    "improvement_score_weight": 0.2,
+    "min_improvement_threshold": 0.05
+  },
+  "data_processing": {
+    "train_split": 0.8,
+    "validation_split": 0.2,
+    "similarity_threshold": 0.95,
+    "max_training_examples": 10000
+  },
+  "scheduling": {
+    "auto_retrain_interval_hours": 168,
+    "min_edits_for_retraining": 50,
+    "max_edits_per_training": 5000
+  }
+} 

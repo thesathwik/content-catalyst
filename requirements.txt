@@ -1,0 +1,46 @@
+# Core Framework
+fastapi
+uvicorn[standard]
+streamlit
+
+# Database & Models
+sqlmodel
+
+# LLM & Embeddings
+llama-cpp-python
+sentence-transformers
+transformers
+torch
+
+# Fine-tuning & LoRA
+peft
+datasets
+evaluate
+accelerate
+bitsandbytes
+
+# Vector Database
+chromadb
+onnxruntime
+
+# Web Scraping
+httpx
+beautifulsoup4
+requests
+
+# Scheduling
+apscheduler
+
+# Data Processing
+pandas
+numpy
+plotly
+
+# CLI & Utils
+rich
+click
+pydantic
+
+# Development
+python-dotenv
+pydantic-settings
