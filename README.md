@@ -49,14 +49,15 @@ Content Catalyst AI is a comprehensive platform that combines artificial intelli
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/content-catalyst-ai.git
-cd content-catalyst-ai
+git clone https://github.com/thesathwik/content-catalyst.git
+cd content-catalyst
 
-# Install dependencies
+# Quick setup (recommended)
+python setup.py
+
+# Or manual setup
 pip install -r requirements.txt
-
-# Setup models
-make setup-models
+python scripts/setup_models.py
 ```
 
 ### 2. Start Services
@@ -346,9 +347,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-- **Project**: [GitHub Repository](https://github.com/yourusername/content-catalyst-ai)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/content-catalyst-ai/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/content-catalyst-ai/discussions)
+- **Project**: [GitHub Repository](https://github.com/thesathwik/content-catalyst)
+- **Issues**: [GitHub Issues](https://github.com/thesathwik/content-catalyst/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/thesathwik/content-catalyst/discussions)
 
 ---
 
